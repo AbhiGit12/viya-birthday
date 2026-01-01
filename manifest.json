@@ -1,0 +1,8 @@
+{
+  "name": "Happy Birthday Viya",
+  "short_name": "Birthday \ud83c\udf82",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ff9a9e",
+  "theme_color": "#ff69b4"
+}
